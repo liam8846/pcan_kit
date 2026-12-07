@@ -26,7 +26,7 @@ libc = "0.2.189"
 embedded-can = "0.4.1"
 serde = { version = "1", features = ["derive"] }
 tokio = { version = "1.54.1", default-features = false }
-windows-sys = "0.61"
+windows-sys = "0.101"
 
 [workspace.lints.rust]
 missing_docs = "warn"
